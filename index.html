@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>To Do List App</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>To Do List</h1>
+
+      <!-- Form -->
+      <div class="todo-form">
+        <input type="text" id="todoInput" placeholder="Add a to-do..." />
+        <input type="date" id="dateInput" />
+        <button id="addBtn">+</button>
+      </div>
+
+      <!-- Action -->
+      <div class="actions">
+        <select id="filter">
+          <option value="all">All</option>
+          <option value="active">Active</option>
+          <option value="completed">Completed</option>
+        </select>
+
+        <button id="deleteAll">Delete All</button>
+      </div>
+
+      <!-- Table -->
+      <table>
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Due Date</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="todoList">
+          <tr>
+            <td colspan="4" class="empty">No tasks found</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
