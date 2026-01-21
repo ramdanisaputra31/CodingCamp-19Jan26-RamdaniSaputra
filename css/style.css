@@ -15,11 +15,12 @@ body {
 
 .container {
   background: #0b1220;
-  width: 600px;
+  width: 100%;
+  max-width: 600px;
   padding: 24px;
+  margin: 16px;
   border-radius: 12px;
   color: #fff;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
 
 h1 {
@@ -132,4 +133,39 @@ tbody tr {
 .empty {
   text-align: center;
   color: #94a3b8;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 20px;
+  }
+
+  .todo-form {
+    flex-direction: column;
+  }
+
+  .todo-form input,
+  .todo-form button {
+    width: 100%;
+  }
+
+  .actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  th,
+  td {
+    padding: 8px 4px;
+  }
+
+  .delete {
+    margin: 2px;
+    padding: 4px 6px;
+    font-size: 12px;
+  }
 }
